@@ -1,1 +1,6 @@
-l2.next.next.next = l1.next.next;
+    if(found){
+      System.out.println("Element is present");
+    }
+    else{
+      System.out.println("Element is not present");
+    }
