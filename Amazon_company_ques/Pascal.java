@@ -13,6 +13,7 @@ public class Pascal{
       System.out.print(ans[i][j] + " ");
       }
       System.out.println();
+      System.out.println();
     }
   }
 }
