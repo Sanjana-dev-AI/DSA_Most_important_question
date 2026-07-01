@@ -14,7 +14,7 @@ public  class SubArray{
     for(int i=0;i<arr.length;i++){
       for(int j=i;j<arr.length;j++){
         for(int k=i;k<=j;k++){
-          sum+=arr[5];
+          sum+=arr[k];
         }
       }
     }
@@ -35,6 +35,14 @@ public  class SubArray{
     }
     System.out.println("max sum of subarray is: "+max);
   }
+  public static void PrintPair(int arr[]){
+    for(int i=0;i<arr.length;i++){
+      for(int j=i+1;j<arr.length;j++){
+        System.out.print("("+arr[i]+","+arr[j]+")");
+      }
+      System.out.println();
+    }
+  }
   public static void main(String args[]){
     int arr[]={1,2,3,4,5};
     subArray(arr);
@@ -42,5 +50,7 @@ public  class SubArray{
     sumOfSubArray(arr);
     System.out.println();
     maxSumOfSubArray(arr);
+    System.out.println();
+    PrintPair(arr);
   }
 }
