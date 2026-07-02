@@ -52,5 +52,7 @@ public  class SubArray{
     maxSumOfSubArray(arr);
     System.out.println();
     PrintPair(arr);
+
+    
   }
 }
