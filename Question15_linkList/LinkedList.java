@@ -142,6 +142,8 @@ public static int search(int key){
         firstAdd(l, 30);
         firstAdd(l, 40);
         firstAdd(l, 50);
+        firstAdd(l, 60);
+        firstAdd(l, 70);
 
         printList();
 
