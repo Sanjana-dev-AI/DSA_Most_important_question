@@ -49,6 +49,7 @@ public static void main(String args[]){
       preorder(root);
       System.out.println();
       inorder(root);
+      System.out.println();
     }
   }
 
