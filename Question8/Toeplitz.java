@@ -12,10 +12,36 @@ public class Toeplitz{
      }
      return true;
   }
-  public static void main(String args[]){
-    int arr[][]={{1,2,3,4},{5,5,2,3},{9,5,1,2}};
-  boolean res=dia(arr);
-    System.out.println(res);
-    
-  }
+  
+    public static String removestring(String s) {
+        StringBuilder sb = new StringBuilder();
+
+        for (char ch : s.toCharArray()) {
+            if (ch == '*') {
+                sb.deleteCharAt(sb.length() - 1);
+            } else {
+                sb.append(ch);
+            }
+        }
+
+        return sb.toString();
+    }
+
+    public static void main(String args[]) {
+
+        int arr[][] = {
+            {1, 2, 3, 4},
+            {5, 5, 2, 3},
+            {9, 5, 1, 2}
+        };
+
+        // Assuming dia(arr) exists
+        // boolean res = dia(arr);
+        // System.out.println(res);
+
+        String str = "leet**code**";
+        String ans = removestring(str);
+
+        System.out.println(ans);
+    }
 }
